@@ -24,6 +24,20 @@ Please click the link below to see the projects: <br>
       <td>2 Dec 26</td>
       <td><a href="midterm.pdf">Midterm</a></td>
     </tr>
+    <tr>
+      <td>3</td>
+      <td><b>Vector Parallel Computing</b></td>
+      <td> Investigation of vector parallel computing: GP-GPU with Nvidia GPU cards</td>
+      <td>16 Dec 26</td>
+      <td><a href="pro2.pdf">Project2</a></td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td><b>Parallel Performance Monitoring</b></td>
+      <td> Investigation of instrumentation types for performance measurements: Source-to source, Executable editing</td>
+      <td>23 Dec 26</td>
+      <td><a href="final.pdf">Project2</a></td>
+    </tr>
   </body>
 </table>
 <br>
