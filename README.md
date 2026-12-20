@@ -34,7 +34,7 @@ Please click the link below to see the projects: <br>
     <tr>
       <td>4</td>
       <td><b>Parallel Performance Monitoring</b></td>
-      <td> Investigation of instrumentation types for performance measurements: Source-to source, Executable editing. Static versus dynamic data collection.</td>
+      <td> Investigation of instrumentation types, parallel performance metrics and contemporary solutions.</td>
       <td>23 Dec 26</td>
       <td><a href="final.pdf">Final</a></td>
     </tr>
